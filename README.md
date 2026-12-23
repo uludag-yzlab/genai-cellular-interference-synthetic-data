@@ -17,9 +17,9 @@ Choose a class and representation below. On GitHub, open the CSV and select **Do
 
 | Interference class | Hourly · TabDiff · 3,987 rows per file | 8-hour sliding window · ForestDiffusion · 3,565 rows per file |
 |---|---|---|
-| Hardware / passive intermodulation (PIM) | [Hourly CSV](data/hourly/Hourly_TabDiff_Hardware_PIM.csv) | [8-hour CSV](data/sliding_window/Rolling8h_ForestDiffusion_Hardware_PIM.csv) |
-| External interference | [Hourly CSV](data/hourly/Hourly_TabDiff_External.csv) | [8-hour CSV](data/sliding_window/Rolling8h_ForestDiffusion_External.csv) |
-| Inter-cell interference (ICI) | [Hourly CSV](data/hourly/Hourly_TabDiff_ICI.csv) | [8-hour CSV](data/sliding_window/Rolling8h_ForestDiffusion_ICI.csv) |
+| Hardware / passive intermodulation (PIM) | [Hourly CSV](Hourly/Hourly_TabDiff_Hardware_PIM.csv) | [8-hour CSV](Sliding_window/Rolling8h_ForestDiffusion_Hardware_PIM.csv) |
+| External interference | [Hourly CSV](Hourly/Hourly_TabDiff_External.csv) | [8-hour CSV](Sliding_window/Rolling8h_ForestDiffusion_External.csv) |
+| Inter-cell interference (ICI) | [Hourly CSV](Hourly/Hourly_TabDiff_ICI.csv) | [8-hour CSV](Sliding_window/Rolling8h_ForestDiffusion_ICI.csv) |
 
 ## What a row represents
 
