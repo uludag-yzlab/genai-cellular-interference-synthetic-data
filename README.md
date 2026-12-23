@@ -21,6 +21,17 @@ Choose a class and representation below. On GitHub, open the CSV and select **Do
 | External interference | [Hourly CSV](Hourly/Hourly_TabDiff_External.csv) | [8-hour CSV](Sliding_window/Rolling8h_ForestDiffusion_External.csv) |
 | Inter-cell interference (ICI) | [Hourly CSV](Hourly/Hourly_TabDiff_ICI.csv) | [8-hour CSV](Sliding_window/Rolling8h_ForestDiffusion_ICI.csv) |
 
+## ICI classification results reported in the article
+
+The study compared each classifier trained on real data alone (baseline) with the same classifier trained on real data plus synthetic inter-cell interference (ICI) samples. Both runs used the same held-out real test set within each representation.
+
+| Representation | Generator | Classifier | Baseline ICI F1 | Augmented ICI F1 | Absolute F1 gain |
+|---|---|---|---:|---:|---:|
+| Hourly | TabDiff | LightGBM | 0.1978 | 0.3883 | +0.1905 |
+| 8-hour sliding window | ForestDiffusion | XGBoost | 0.3182 | 0.6364 | +0.3182 |
+
+ICI recall rose from 10.98% to 24.39% for hourly observations and from 18.92% to 56.76% for 8-hour windows. ICI precision decreased from 100% to 95.24% and 72.41%, respectively.
+
 ## What a row represents
 
 - **Hourly.** One row contains 30 synthetic key performance indicator (KPI) values for an hourly observation and one class label, for 31 columns in total.
